@@ -1,7 +1,5 @@
 <div align="center">
   <img width="250" height="250" alt="logo" src="logo.png" />
-  <br>
-  <img width="400" alt="text_logo" src="text_logo.png" />
 </div>
 
 # ⚡ Jhatpat Downloader v7.0
