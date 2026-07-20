@@ -43,7 +43,7 @@ Jhatpat Downloader is built using a modern, robust stack designed for maximum sp
 2. **Install Jhatpat Scout:**
    - Open your browser's extension settings.
    - Enable **Developer mode**.
-   - Click **Load unpacked** and select the `Jhatpat_Scout` folder to install the browser extension.
+   - Click **Load unpacked** and select the `Jhatpat_Scout` folder to install the browser extension. *(Note: The `Jhatpat_Scout` folder can be found in the app's installation destination folder on your PC).*
 3. **Start Downloading!**
    - **Through the Browser:** Navigate to any supported webpage. Click the Jhatpat Scout extension icon to detect media, and click Download. The link (along with your cookies) will be instantly fired to the desktop app!
    - **Via Clipboard:** Simply copy a direct file link, video URL, or Magnet link to your Windows clipboard. Jhatpat will automatically detect it and prompt you to download.
