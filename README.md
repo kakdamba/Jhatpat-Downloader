@@ -1,3 +1,7 @@
+<div align="center">
+  <img width="538" height="525" alt="logo" src="https://github.com/user-attachments/assets/28eb35f7-1e88-4e88-9a41-28f59be31446" />
+</div>
+
 # ⚡ Jhatpat Downloader v7.0
 
 Welcome to **Jhatpat Downloader**, a blazingly fast, highly integrated media and file downloading powerhouse. Designed with a stunning dark-mode UI and seamless browser integration, Jhatpat takes the friction out of downloading videos, audio, torrents, and direct files.
@@ -6,13 +10,12 @@ Welcome to **Jhatpat Downloader**, a blazingly fast, highly integrated media and
 
 ## ✨ Key Features
 
-- **Jhatpat Scout (Chrome Extension):** A beautifully redesigned extension that seamlessly detects video/audio media and direct files on any webpage in real-time.
-- **Smart Cookie & Referrer Stealing:** Automatically utilizes your active browser cookies and referrers to effortlessly bypass Cloudflare and strict anti-bot protections (flawlessly handles sites like Elgato).
+- **Jhatpat Scout (Browser Extension):** A beautifully redesigned browser extension that seamlessly detects video/audio media and direct files on any webpage in real-time.
+- **Smart Cookie & Referrer Stealing:** Automatically utilizes your active browser cookies and referrers to effortlessly bypass strict anti-bot protections and strict firewalls on protected websites.
 - **True Generic Downloads:** Intercepts raw file links directly from your browser and passes them to our high-speed engine, bypassing unnecessary metadata checks.
 - **Floating Download Popup:** Get instant, non-intrusive visual feedback whenever a download starts, keeping your workflow completely uninterrupted.
 - **Full Torrent Support:** Natively handles Magnet links and `.torrent` files with automatic state-saving—so your torrents resume exactly where they left off if you close the app.
 - **Multi-Format Media Extraction:** Download stunning 4K, 1080p, or 720p videos, or extract crisp 320kbps MP3 audio seamlessly.
-- **Startup Shield Protection:** A built-in 10-second startup shield ensures that old, pending browser downloads don't flood your screen when you restart your PC.
 - **Rock-Solid Threading:** A fully thread-safe queue worker ensures that UI prompts (like "Overwrite File?") pause gracefully without deadlocking the background download engine.
 
 ---
@@ -26,7 +29,7 @@ Jhatpat Downloader is built using a modern, robust stack designed for maximum sp
   - **`aria2c`**: Used for lightning-fast multi-connection generic downloads and robust Torrent handling.
   - **`yt-dlp`**: The industry standard for extracting video/audio metadata and media from thousands of platforms.
   - **`FFmpeg`**: Powers on-the-fly video/audio merging and high-quality MP3 extraction.
-- **Browser Integration:** Vanilla **JavaScript, HTML, and CSS** utilizing the powerful Chrome Extension API.
+- **Browser Integration:** Vanilla **JavaScript, HTML, and CSS** utilizing modern browser extension APIs.
 - **Build & Deployment:** 
   - **PyInstaller** for compiling the app into a seamless, standalone executable.
   - **Inno Setup (ISCC)** for generating the professional Windows installer.
@@ -38,8 +41,8 @@ Jhatpat Downloader is built using a modern, robust stack designed for maximum sp
 1. **Install the App:**
    - Download and run the `JhatpatDownloader_v7.0_Setup.exe` installer. This will set up the app, engines, and create your desktop shortcuts.
 2. **Install Jhatpat Scout:**
-   - Open Google Chrome and go to `chrome://extensions/`.
-   - Enable **Developer mode** in the top right.
+   - Open your browser's extension settings.
+   - Enable **Developer mode**.
    - Click **Load unpacked** and select the `Jhatpat_Scout` folder to install the browser extension.
 3. **Start Downloading!**
    - **Through the Browser:** Navigate to any supported webpage. Click the Jhatpat Scout extension icon to detect media, and click Download. The link (along with your cookies) will be instantly fired to the desktop app!
@@ -48,4 +51,6 @@ Jhatpat Downloader is built using a modern, robust stack designed for maximum sp
 
 ---
 
-*Built with ❤️ for speed, reliability, and an unbeatable user experience.*
+<div align="center">
+  <b>Built by Kakdamba</b>
+</div>
