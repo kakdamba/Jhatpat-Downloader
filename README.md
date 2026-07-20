@@ -1,7 +1,7 @@
 <div align="center">
-  <img width="250" height="250" alt="logo" src="https://github.com/user-attachments/assets/28eb35f7-1e88-4e88-9a41-28f59be31446" />
+  <img width="250" height="250" alt="logo" src="logo.png" />
   <br>
-  <img width="400" alt="text_logo" src="https://github.com/user-attachments/assets/5cad00a6-198b-4631-bcf0-d679aa1557e4" />
+  <img width="400" alt="text_logo" src="text_logo.png" />
 </div>
 
 # ⚡ Jhatpat Downloader v7.0
