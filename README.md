@@ -1,56 +1,76 @@
 <div align="center">
-  <img width="250" height="250" alt="logo" src="logo.png" />
+  <img width="160" height="160" alt="Jhatpat Downloader" src="logo.png" />
+
+  # Jhatpat Downloader
+
+  Fast Windows download manager with a browser extension — built on `aria2c`, `yt-dlp`, and `FFmpeg`.
+
+  [![Latest Release](https://img.shields.io/github/v/release/kakdamba/Jhatpat-Downloader?style=flat-square&color=FF9F1A&label=Release)](https://github.com/kakdamba/Jhatpat-Downloader/releases/latest)
+  [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-161B22?style=flat-square)](https://github.com/kakdamba/Jhatpat-Downloader/releases/latest)
+  [![Python](https://img.shields.io/badge/Python-3.x%20%7C%20CustomTkinter-161B22?style=flat-square)](#tech-stack)
 </div>
 
-# ⚡ Jhatpat Downloader v7.0
+---
 
-Welcome to **Jhatpat Downloader**, a blazingly fast, highly integrated media and file downloading powerhouse. Designed with a stunning dark-mode UI and seamless browser integration, Jhatpat takes the friction out of downloading videos, audio, torrents, and direct files.
+## Features
+
+| Area | What it does |
+|---|---|
+| **Web Files & AI Models** | Multi-connection downloads via `aria2c` with auto-sorted folders (`Programs`, `Archives`, `Documents`, `Disk Images`, `Models` for `.gguf` / `.safetensors` / `.onnx`, `Videos`, `Audio`, `Images`). |
+| **Smart Duplicate Handling** | Checks both your download folder and history (matching URL + filename) and lets you choose **Overwrite**, **Rename**, or **Skip**. |
+| **Protected Host Fallback** | Falls back from `HEAD` to 1-byte `Range` probes and uses `curl_cffi` browser TLS impersonation when `aria2c` hits anti-bot checks, surfacing real HTTP errors. |
+| **Video & Audio (`yt-dlp` + `FFmpeg`)** | Download up to 4K video (`MP4`, `MOV`, `MKV`) or extract `320kbps MP3` / `WAV` audio, plus built-in **Convert Video** and **Extract Audio** tools for local files. |
+| **Torrents & Magnets** | Native `.torrent` and `magnet:` downloads with pause/resume and shutdown state recovery (`torrents_state.json`). |
+| **Jhatpat Scout** | Companion Manifest V3 extension for Chrome, Brave, and Edge that intercepts browser downloads and scans pages for videos, audio, images, and subtitles. |
+| **In-App Updates** | Checks GitHub Releases on launch for silent background updates, plus a 1-click `yt-dlp` engine patcher inside **Settings** so YouTube fixes don't require reinstalling. |
 
 ---
 
-## ✨ Key Features
+## Download & Install
 
-- **Jhatpat Scout (Browser Extension):** A beautifully redesigned browser extension that seamlessly detects video/audio media and direct files on any webpage in real-time.
-- **Smart Cookie & Referrer Stealing:** Automatically utilizes your active browser cookies and referrers to effortlessly bypass strict anti-bot protections and strict firewalls on protected websites.
-- **True Generic Downloads:** Intercepts raw file links directly from your browser and passes them to our high-speed engine, bypassing unnecessary metadata checks.
-- **Floating Download Popup:** Get instant, non-intrusive visual feedback whenever a download starts, keeping your workflow completely uninterrupted.
-- **Full Torrent Support:** Natively handles Magnet links and `.torrent` files with automatic state-saving—so your torrents resume exactly where they left off if you close the app.
-- **Multi-Format Media Extraction:** Download stunning 4K, 1080p, or 720p videos, or extract crisp 320kbps MP3 audio seamlessly.
-- **Rock-Solid Threading:** A fully thread-safe queue worker ensures that UI prompts (like "Overwrite File?") pause gracefully without deadlocking the background download engine.
-
----
-
-## 🛠️ Technology Stack
-
-Jhatpat Downloader is built using a modern, robust stack designed for maximum speed and reliability:
-
-- **Frontend UI:** Python 3 with **CustomTkinter** (delivering a premium, modern dark-mode experience).
-- **Download Engines:** 
-  - **`aria2c`**: Used for lightning-fast multi-connection generic downloads and robust Torrent handling.
-  - **`yt-dlp`**: The industry standard for extracting video/audio metadata and media from thousands of platforms.
-  - **`FFmpeg`**: Powers on-the-fly video/audio merging and high-quality MP3 extraction.
-- **Browser Integration:** Vanilla **JavaScript, HTML, and CSS** utilizing modern browser extension APIs.
-- **Build & Deployment:** 
-  - **PyInstaller** for compiling the app into a seamless, standalone executable.
-  - **Inno Setup (ISCC)** for generating the professional Windows installer.
+1. Download the latest **`JhatpatDownloader_*_Setup.exe`** installer from [**GitHub Releases**](https://github.com/kakdamba/Jhatpat-Downloader/releases/latest).
+2. Run the installer — it bundles the desktop app, `aria2c`, `FFmpeg`, and `Jhatpat_Scout`.
+3. **(Optional) Install the Jhatpat Scout browser extension:**
+   - Open `chrome://extensions` (or `edge://extensions` / `brave://extensions`).
+   - Enable **Developer mode** (top right).
+   - Click **Load unpacked** and select the `Jhatpat_Scout` folder inside your installation directory (`C:\Program Files\Jhatpat Downloader\Jhatpat_Scout`).
 
 ---
 
-## 🚀 How to Use
+## Usage
 
-1. **Install the App:**
-   - Download and run the `JhatpatDownloader_v7.0_Setup.exe` installer. This will set up the app, engines, and create your desktop shortcuts.
-2. **Install Jhatpat Scout:**
-   - Open your browser's extension settings.
-   - Enable **Developer mode**.
-   - Click **Load unpacked** and select the `Jhatpat_Scout` folder to install the browser extension. *(Note: The `Jhatpat_Scout` folder can be found in the app's installation destination folder on your PC).*
-3. **Start Downloading!**
-   - **Through the Browser:** Navigate to any supported webpage. Click the Jhatpat Scout extension icon to detect media, and click Download. The link (along with your cookies) will be instantly fired to the desktop app!
-   - **Via Clipboard:** Simply copy a direct file link, video URL, or Magnet link to your Windows clipboard. Jhatpat will automatically detect it and prompt you to download.
-   - **Manual Queue:** Open the Jhatpat desktop app and manually paste your links directly into the queue.
+- **Browser Downloads:** Click any downloadable file in Chrome/Edge/Brave and Jhatpat Scout hands it off to the app automatically (falling back to the browser if the app isn't running).
+- **Page Media & Images:** Click the **Jhatpat Scout** toolbar icon on a webpage to list detected videos, audio, images, or subtitles and send them to the app with your active cookies and referer.
+- **Paste URL / Clipboard:** Paste any video link, direct file URL, or `magnet:` link into the app to choose quality, format, or start downloading immediately.
+
+---
+
+## Tech Stack
+
+- **Desktop App:** Python 3, CustomTkinter, Flask (`127.0.0.1:5001` local bridge), `pystray`
+- **Engines:** `aria2c` (`1.37.0`), `yt-dlp`, `FFmpeg` (`8.1.1`), `curl_cffi`
+- **Browser Extension:** Manifest V3 (`Jhatpat_Scout/`)
+- **Packaging:** PyInstaller + Inno Setup
+
+---
+
+## Build From Source
+
+```powershell
+# 1. Run from source
+python main.py
+
+# 2. Build standalone executable (bundles curl_cffi native DLLs)
+python -m PyInstaller --noconfirm JhatpatDownloader_v<version>.spec
+
+# 3. Build Windows installer (requires Inno Setup 6)
+& "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" setup_v<version>.iss
+```
+
+See [CHANGELOG.md](CHANGELOG.md) for the full version history.
 
 ---
 
 <div align="center">
-  <b>Built by Kakdamba</b>
+  Built by <a href="https://github.com/kakdamba">Kakdamba</a>
 </div>
